@@ -20,7 +20,9 @@ import {
   X,
   ChevronRight,
   Star,
-  Quote
+  Quote,
+  Instagram,
+  Facebook
 } from 'lucide-react';
 
 const BRAND_COLOR = '#15803d';
@@ -98,6 +100,16 @@ export default function App() {
                   {item}
                 </button>
               ))}
+              <div className="flex items-center space-x-4 border-l border-gray-300 pl-6">
+                <a href="https://www.instagram.com/bcl_landscaping/" target="_blank" rel="noopener noreferrer" className={`hover:text-[#15803d] transition-colors ${isScrolled ? 'text-gray-700' : 'text-gray-200'}`}>
+                  <Instagram className="h-5 w-5" />
+                  <span className="sr-only">Instagram</span>
+                </a>
+                <a href="https://www.facebook.com/121691804366957?ref=NONE_xav_ig_profile_page_web" target="_blank" rel="noopener noreferrer" className={`hover:text-[#15803d] transition-colors ${isScrolled ? 'text-gray-700' : 'text-gray-200'}`}>
+                  <Facebook className="h-5 w-5" />
+                  <span className="sr-only">Facebook</span>
+                </a>
+              </div>
               <button 
                 onClick={() => scrollTo('contact')}
                 className="bg-[#15803d] hover:bg-[#166534] text-white px-6 py-2.5 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-[#15803d]/30"
@@ -131,6 +143,16 @@ export default function App() {
                 {item}
               </button>
             ))}
+            <div className="flex items-center space-x-6 pt-2 pb-4">
+              <a href="https://www.instagram.com/bcl_landscaping/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#15803d]">
+                <Instagram className="h-6 w-6" />
+                <span className="sr-only">Instagram</span>
+              </a>
+              <a href="https://www.facebook.com/121691804366957?ref=NONE_xav_ig_profile_page_web" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-[#15803d]">
+                <Facebook className="h-6 w-6" />
+                <span className="sr-only">Facebook</span>
+              </a>
+            </div>
           </motion.div>
         )}
       </nav>
@@ -489,7 +511,17 @@ export default function App() {
           <p className="text-gray-500 text-sm text-center md:text-left">
             &copy; {new Date().getFullYear()} BCL Landscaping. All rights reserved. Serving Sydney, NSW.
           </p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
+          <div className="flex items-center space-x-6 mt-4 md:mt-0">
+            <div className="flex space-x-4 mr-4">
+              <a href="https://www.instagram.com/bcl_landscaping/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors">
+                <Instagram className="h-5 w-5" />
+                <span className="sr-only">Instagram</span>
+              </a>
+              <a href="https://www.facebook.com/121691804366957?ref=NONE_xav_ig_profile_page_web" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors">
+                <Facebook className="h-5 w-5" />
+                <span className="sr-only">Facebook</span>
+              </a>
+            </div>
             <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Privacy Policy</a>
             <a href="#" className="text-gray-500 hover:text-white text-sm transition-colors">Terms of Service</a>
           </div>
